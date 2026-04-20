@@ -1,0 +1,21 @@
+[project]
+name = "copiloto-agente-consultivo-decisoes-mkt-financeiro"
+version = "0.1.0"
+description = "Este repositório implementa um copiloto inteligente de apoio à decisão comercial aplicado ao domínio financeiro, desenvolvido como projeto final do curso de extensão em Fundamentos e Operação Prática em IA do SENAI Cimatec, conduzido pelo professor Eduardo Moraes."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "ipython>=9.12.0",
+    "ipywidgets>=8.1.8",
+    "kagglehub>=1.0.0",
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.14",
+    "markdown>=3.10.2",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "scikit-learn>=1.8.0",
+]
